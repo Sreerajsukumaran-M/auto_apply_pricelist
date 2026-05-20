@@ -1,0 +1,10 @@
+<odoo>
+        <menuitem id="menu_auto_apply_pricelist_root"
+              name="auto_apply_pricelist"
+              parent="sale.menu_sales_config"/>
+
+    <menuitem id="menu_auto_apply_pricelist"
+              name="Requests_pricelist"
+              parent="menu_auto_apply_pricelist_root"
+              action="action_country_pricelist"/>
+</odoo>
